@@ -10,7 +10,7 @@
   "type": "module",
   "sideEffects": false,
   "description": "Framework-agnostic chat core: messages and threads, @-mentions and their autocomplete, attachments, agent participants and their signed webhooks, and a client store. No runtime dependencies.",
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.25.1",
   "engines": {
     "node": ">=20"
   },
