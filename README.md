@@ -88,6 +88,8 @@ In React, `useSyncExternalStore(composer.subscribe, composer.getState)`.
 
 ## Develop
 
+pnpm 12 is pinned in `packageManager` (12.25.1); an older pnpm switches to it on its own.
+
 ```sh
 pnpm install
 pnpm test            # vitest, offline (fetch throws in tests)
